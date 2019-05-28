@@ -16,8 +16,6 @@ Fix: Check that the cable is connected the right way to the camera module and th
 If you problem still persists, check the log file.
 To get access to the log file, do the following:
 
-1. Connect to the Raspberry Pi via ssh (password is `raspberry`)
-`ssh pi@raspberrypi.local`
-2. View the log output with `tail`
-`tail -f /var/log/hkcam/current`
+1. Connect to the Raspberry Pi via ssh (password is `raspberry`) `ssh pi@raspberrypi.local`
+2. View the log output with `tail -f /var/log/hkcam/current`
 3. Create new issue and attach the log file.
