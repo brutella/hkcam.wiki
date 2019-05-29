@@ -12,7 +12,9 @@ Cause: The camera module is not connected.
 
 Fix: Check that the cable is connected the right way to the camera module and the Raspberry Pi. Also make sure that the cable is not loose at the location shown in the image below.
 <img alt="Loose camera cables" src="https://github.com/brutella/hkcam/blob/master/_img/loose-camera-cables.jpg?raw=true"/>
+
 ---
+
 ### Log File
 
 If your problem still persists, check the log file.
