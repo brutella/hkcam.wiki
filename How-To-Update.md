@@ -25,7 +25,7 @@ brew install go
 
 1. Clone the project with `git clone https://github.com/brutella/hkcam.git`
 2. Fetch all branches with `git fetch --all`
-3. Checkout a specific commit or branch – for example `git checkout fix-ip-search`
+3. Checkout a specific commit or branch – for example `git checkout <commit-hash|branch-name>`
 4. Change directory into the project with `cd hkcam`
 5. Build hkcam with `make build`
 6. Copy the new binary onto the raspberry pi with `scp build/hkcam-_linux_armhf/usr/bin/hkcam pi@raspberrypi.local:~`
