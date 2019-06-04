@@ -1,4 +1,4 @@
-### Problem: The camera is not responding.
+### No Response
 
 Cause: The camera is probably not connected to your local network.
 
@@ -6,7 +6,7 @@ Fix: Verify that the Raspberry Pi is connected to your network by pinging it wit
 
 ---
 
-### The camera always shows a black image.
+### Black image
 
 Cause: The camera module is not connected.
 
