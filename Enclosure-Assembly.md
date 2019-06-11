@@ -14,3 +14,5 @@ Use the following guide as a reference when assembling your HKCam enclosure.
 
 Try to put your fingernail between the lid and the body to put the last beam into the slot.
 <img alt="Lid beams" src="https://github.com/brutella/hkcam/blob/master/_img/assembly-lid-snap.jpg?raw=true"/>
+
+If your camera module v1.3 doesn't fit into the camera hole, please checkout this [issue](https://github.com/brutella/hkcam/issues/28).
