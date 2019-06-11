@@ -15,6 +15,10 @@ Fix: Check that the cable is connected the right way to the camera module and th
 
 ---
 
+### Camera doesn't fit into the hole
+
+Camera modules v1.3 from Aliexpress seem to have varying accuracy and therefore might not might well into the camera hole. Please checkout this [issue](https://github.com/brutella/hkcam/issues/28) to resolve this issue.
+
 ### Log File
 
 If your problem still persists, check the log file.
